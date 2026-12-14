@@ -48,6 +48,8 @@ Mass near the hinge adds almost zero anti-tip leverage. Cutting two large window
 * **Tape:** `3M 300LSE` ultra-thin double-sided adhesive tape (`~0.17 mm` thick).
 * **Feet:** 4 thin matte-black silicone/rubber corner dots keep it quiet and scratch-free on glass tables.
 
+![3M 300LSE tape layout](images/tape.jpg)
+
 ---
 
 ## License
